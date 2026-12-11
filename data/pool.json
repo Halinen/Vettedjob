@@ -22,5 +22,17 @@
     "fetched_at": "2026-12-08",
     "evaluated": true,
     "is_remote": false
+  },
+  "spy_848cd074a833": {
+    "title": "Embedded Software Engineer (C/C++), Machine Learning",
+    "company": "Qualcomm",
+    "location": "Markham, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=40859d0b4ee97ff7",
+    "description": "**Company:**\n------------\n\nQualcomm Canada ULC\n\n**Job Area:**\n-------------\n\nEngineering Group, Engineering Group > Machine Learning Engineering\n\n**General Summary:**\n\n  \n\nAs a member of Low Power AI solution team, you will play a critical role at deploying AI models on Qualcomm's low power AI accelerator. The position focuses on mapping high level machine learning operators to low level hardware instructions, involving various optimization techniques: graph transformation, scheduling, memory planning, individual operator implementation, quantization, etc. Your expertise at machine learning is expected to enhance inference efficiency and accuracy of different models on Qualcomm's hardware architecture. **New Positio** n\n\n  \n\n**Skills / Experience Required:**\n\n* Solid hands-on skills and experience on performance optimization.\n* Proficient programming skills in C/C++\n* Machine learning knowledge is a plus..\n* Experience with Linux/Android development environment and tools.\nFamiliar with",
+    "type": "job",
+    "source": "system_mle_toronto",
+    "fetched_at": "2026-12-11",
+    "evaluated": true,
+    "is_remote": false
   }
 }
